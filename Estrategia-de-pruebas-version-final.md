@@ -1,0 +1,1 @@
+[Estrategia de pruebas entrega final](https://uniandes-my.sharepoint.com/:w:/g/personal/r_caicedom_uniandes_edu_co/Ef74bphUW9dKn72Zp9xK1u8BpE-gnh6NPWSaMLGYj4ltgA?e=JnZGM2)
